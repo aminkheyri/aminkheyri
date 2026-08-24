@@ -11,7 +11,6 @@
 <a href="https://linkedin.com/in/amin-kheyri-9102aa237"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:aminkheyrri@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/aminkheyri"><img src="https://img.shields.io/badge/Tehran,%20Iran-1F3B63?style=for-the-badge&logo=googlemaps&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=aminkheyri&style=for-the-badge&color=2E6FB7&label=PROFILE+VIEWS" />
 
 </div>
 
