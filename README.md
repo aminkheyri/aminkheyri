@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3B63,100:2E6FB7&height=180&section=header&text=Mohammad%20Amin%20Kheyri&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Python%20%C2%B7%20Backend%20%C2%B7%20NLP%20%2F%20AI&descAlignY=55&descSize=18" width="100%" />
+<img src="./assets/header.svg" alt="Mohammad Amin Kheyri — Python · Backend · NLP / AI" width="100%" />
 
 <a href="https://github.com/aminkheyri">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=2E6FB7&center=true&vCenter=true&width=650&lines=Backend+Engineer+%7C+Django+%2B+FastAPI;NLP+%26+Conversational+AI+Engineer;Building+a+conversational+recommender+at+Namava;MSc+candidate+%40+Amirkabir+University+of+Technology" alt="Typing SVG" />
@@ -45,34 +45,12 @@ Python engineer with **4+ years** building production backend systems and applie
 
 ## 📌 Public Repositories
 
-<div align="center">
-
-<a href="https://github.com/aminkheyri/blog-api">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=aminkheyri&repo=blog-api&hide_border=true&theme=tokyonight" />
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminkheyri&repo=blog-api&hide_border=true&theme=default" height="115" />
-  </picture>
-</a>
-<a href="https://github.com/aminkheyri/SocialMedia">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=aminkheyri&repo=SocialMedia&hide_border=true&theme=tokyonight" />
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminkheyri&repo=SocialMedia&hide_border=true&theme=default" height="115" />
-  </picture>
-</a>
-<a href="https://github.com/aminkheyri/django-question-and-answer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=aminkheyri&repo=django-question-and-answer&hide_border=true&theme=tokyonight" />
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminkheyri&repo=django-question-and-answer&hide_border=true&theme=default" height="115" />
-  </picture>
-</a>
-<a href="https://github.com/aminkheyri/PriorityAware-DE-RALBA">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=aminkheyri&repo=PriorityAware-DE-RALBA&hide_border=true&theme=tokyonight" />
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminkheyri&repo=PriorityAware-DE-RALBA&hide_border=true&theme=default" height="115" />
-  </picture>
-</a>
-
-</div>
+| Repo | Stack | What it is |
+|---|---|---|
+| **[blog-api](https://github.com/aminkheyri/blog-api)** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) | A blog REST API built with Django |
+| **[SocialMedia](https://github.com/aminkheyri/SocialMedia)** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) | Social platform, inspired by mongard.ir |
+| **[django-question-and-answer](https://github.com/aminkheyri/django-question-and-answer)** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) | Q&A application |
+| **[PriorityAware-DE-RALBA](https://github.com/aminkheyri/PriorityAware-DE-RALBA)** | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) | Priority-aware resource-aware load balancing for cloud task scheduling |
 
 ---
 
@@ -115,30 +93,6 @@ Python engineer with **4+ years** building production backend systems and applie
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aminkheyri&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true" />
-  <img src="https://github-readme-stats.vercel.app/api?username=aminkheyri&show_icons=true&hide_border=true&theme=default&count_private=true&include_all_commits=true" height="165" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aminkheyri&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&hide=css,html,scss" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aminkheyri&layout=compact&hide_border=true&theme=default&langs_count=8&hide=css,html,scss" height="165" />
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=aminkheyri&hide_border=true&theme=tokyonight" />
-  <img src="https://streak-stats.demolab.com?user=aminkheyri&hide_border=true&theme=default" height="165" />
-</picture>
-
-</div>
-
----
-
 <div align="center">
 
 ### 🤝 Let's Connect
@@ -147,6 +101,6 @@ Open to backend, NLP and conversational-AI roles — remote or on-site.
 
 <a href="mailto:aminkheyrri@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch-2E6FB7?style=for-the-badge&logo=minutemailer&logoColor=white" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E6FB7,100:1F3B63&height=120&section=footer" width="100%" />
+<img src="./assets/footer.svg" alt="" width="100%" />
 
 </div>
